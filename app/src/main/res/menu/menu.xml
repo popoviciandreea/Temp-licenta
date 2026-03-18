@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/itemFAQ"
+        android:title="FAQ" />
+    <item android:id="@+id/itemChangeCurrency"
+        android:title="Change Currency"
+        />
+    <item android:id="@+id/itemChangeUsername"
+        android:title="Change username"
+        />
+    <item android:id="@+id/itemChangePassword"
+        android:title="Change Password"
+        />
+    <item android:id="@+id/itemChangeEmail"
+        android:title="Change email"
+        />
+    <item android:id="@+id/itemDeleteAccount"
+        android:title="Delete account"
+        />
+
+    <item android:id="@+id/itemLogOut"
+        android:title="Log Out"
+        />
+</menu>

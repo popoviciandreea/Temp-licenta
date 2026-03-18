@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "498403317575",
+    "project_id": "money-planner-database",
+    "storage_bucket": "money-planner-database.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498403317575:android:8333e8d6d17047b3761e62",
+        "android_client_info": {
+          "package_name": "com.example.licenta_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498403317575-fotcbkjtuermbjhebiikf4sv9soscslc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLqtpDhb5iVgzndQgQYLo4nJTQpioB6xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498403317575-fotcbkjtuermbjhebiikf4sv9soscslc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

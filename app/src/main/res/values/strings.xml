@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">LICENTA_1</string>
+
+    <string name="username_error">Invalid Username!</string>
+    <string name="email_error">Invalid Email Address!</string>
+    <string name="password_error">Invalid Password!</string>
+    <string name="user_error">User failed to be created</string>
+    <string name="user_login_error">User failed to log in</string>
+    <string name="add_income_error">Insert income</string>
+    <string name="add_basic_exp_error">Insert expenses</string>
+    <string name="add_other_exp_error">Insert expenses</string>
+    <string name="add_saving_plan_both_error">You need to complete all fields</string>
+    <string name="add_saving_plan_error">Error! Saving plan could not be created</string>
+
+    <string name="user_creation_validation">User Created Successfully!</string>
+    <string name="user_login_validation">User Successfully logged in!</string>
+    <string name="add_income_validation">Income inserted!</string>
+    <string name="add_basic_exp_validation">Basic expenses inserted!</string>
+    <string name="add_other_exp_validation">Other expenses inserted!</string>
+    <string name="add_saving_plan_validation">Saving plan has been created!</string>
+
+    <string name="add_income">Add Income</string>
+    <string name="add">Add</string>
+    <string name="mortgage">Mortgage</string>
+    <string name="phone">Phone</string>
+    <string name="cable">Cable</string>
+    <string name="electricity">Electricity</string>
+    <string name="transport">Transport</string>
+    <string name="heating">Heating</string>
+    <string name="food">Food</string>
+    <string name="water">Water</string>
+    <string name="clothes">Clothes</string>
+    <string name="travelling">Travelling</string>
+    <string name="fun_expenses">Fun Expenses</string>
+    <string name="add_your_sum">Add your sum</string>
+    <string name="data_registered_error">Data is already registered for this month</string>
+    <string name="registered_income_error">No income registered</string>
+    <string name="add_sum">Add Sum</string>
+    <string name="add_interest_rate">Add interest rate</string>
+    <string name="add_years">Add years</string>
+    <string name="no_data_inserted_mortgage_error">No data inserted. You must firstly complete your monthly situation.</string>
+    
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <string-array name="currencies">
+        <item>RON</item>
+        <item>EUR</item>
+        <item>USD</item>
+    </string-array>
+</resources>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_second"
+    tools:context=".OtherExpensesTrackerActivity">
+
+    <EditText
+        android:id="@+id/clothesExpensesTxt"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="52dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginRight="16dp"
+        android:background="?attr/popupMenuBackground"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="@string/clothes"
+        android:inputType="number"
+        android:paddingLeft="10dp"
+        app:layout_constraintEnd_toStartOf="@+id/travellingExpensesTxt"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/travellingExpensesTxt"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="52dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginRight="16dp"
+        android:background="?attr/popupMenuBackground"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="@string/travelling"
+        android:inputType="number"
+        android:paddingLeft="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/clothesExpensesTxt"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/funExpensesTxt"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginRight="16dp"
+        android:background="?attr/popupMenuBackground"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="@string/fun_expenses"
+        android:inputType="number"
+        android:paddingLeft="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/clothesExpensesTxt" />
+
+    <CalendarView
+        android:id="@+id/otherExpenseCalendar"
+        android:layout_width="409dp"
+        android:layout_height="305dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:drawable/divider_horizontal_dark"
+        android:fontFamily="@font/baloo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/funExpensesTxt" />
+
+    <Button
+        android:id="@+id/addOtherExpensesConfirmBtn"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:fontFamily="@font/baloo"
+        android:text="Add"
+        android:textSize="20sp"
+        app:backgroundTint="#3F51B5"
+        app:layout_constraintEnd_toStartOf="@+id/cancelOtherExpenseBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/otherExpenseCalendar" />
+
+    <Button
+        android:id="@+id/cancelOtherExpenseBtn"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginRight="60dp"
+        android:fontFamily="@font/baloo"
+        android:text="Cancel"
+        android:textSize="20sp"
+        app:backgroundTint="#F44336"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/addOtherExpensesConfirmBtn"
+        app:layout_constraintTop_toBottomOf="@+id/otherExpenseCalendar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

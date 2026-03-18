@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/okBtn"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".CreateUserActivity">
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="343dp"
+        android:layout_height="230dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginLeft="34dp"
+        android:layout_marginTop="46dp"
+        android:layout_marginEnd="34dp"
+        android:layout_marginRight="34dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/create_account_logo" />
+
+    <EditText
+        android:id="@+id/main_passwordTxt"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/key_lock_icon"
+        android:drawablePadding="5dp"
+        android:background="@drawable/background_edit_text"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textColorHighlight="#F44336"
+        android:textColorLink="#F44336"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/create_emailTxt"
+        android:drawableLeft="@drawable/key_lock_icon" />
+
+    <EditText
+        android:id="@+id/main_emailTxt"
+        android:layout_width="409dp"
+        android:layout_height="0dp"
+        android:background="@drawable/background_edit_text"
+        android:drawableStart="@drawable/user_icon"
+        android:drawableLeft="@drawable/user_icon"
+        android:drawablePadding="5dp"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="Username"
+        android:inputType="textPersonName"
+        android:textColorHighlight="#F44336"
+        android:textColorLink="#F44336"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView3" />
+
+    <EditText
+        android:id="@+id/create_emailTxt"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/email_icon"
+        android:drawablePadding="5dp"
+        android:background="@drawable/background_edit_text"
+        android:ems="10"
+        android:fontFamily="@font/baloo"
+        android:hint="Email Address"
+        android:inputType="textEmailAddress"
+        android:textColorHighlight="#F44336"
+        android:textColorLink="#F44336"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_emailTxt"
+        android:drawableLeft="@drawable/email_icon" />
+
+    <Button
+        android:id="@+id/okCreateBtn"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:fontFamily="@font/baloo"
+        android:text="Ok"
+        android:textSize="20sp"
+        app:backgroundTint="#3F51B5"
+        app:layout_constraintEnd_toStartOf="@+id/cancelCreateBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_passwordTxt" />
+
+    <Button
+        android:id="@+id/cancelCreateBtn"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="100dp"
+        android:layout_marginRight="100dp"
+        android:fontFamily="@font/baloo"
+        android:text="Cancel"
+        android:textSize="20sp"
+        app:backgroundTint="#F44336"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/okCreateBtn"
+        app:layout_constraintTop_toBottomOf="@+id/main_passwordTxt" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
